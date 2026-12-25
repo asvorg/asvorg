@@ -5,12 +5,12 @@
 
 ## Projects/Tools
 
-- [Adaptive Deception Canaries](https://github.com/asvorg/adaptive-deception-canaries/) Canaries designed to trick and track offensive AI agents
-- [enum.sh](https://github.com/asvorg/enum.sh)
-- [RSA](https://github.com/asvorg/tiralabra)
-- [Password wallet](https://github.com/asvorg/ot-harjoitustyo)
-- [Slash Smuggler](https://github.com/asvorg/slashsmuggler) double encoding tool
-- [WAFSniff](https://github.com/asvorg/WAFSniff)
+- [Adaptive Deception Canaries](https://github.com/asvorg/adaptive-deception-canaries/) canaries designed to trick and track offensive AI agents
+- [enum.sh](https://github.com/asvorg/enum.sh) A quick Linux/Windows enumeration tool, designed for HTB use
+- [RSA](https://github.com/asvorg/tiralabra) RSA written in Rust, school project
+- [Password wallet](https://github.com/asvorg/ot-harjoitustyo) Password wallet in Python, school project
+- [Slash Smuggler](https://github.com/asvorg/slashsmuggler) Double encoding tool
+- [WAFSniff](https://github.com/asvorg/WAFSniff) WAF detector
 
 
 ## PoCs
