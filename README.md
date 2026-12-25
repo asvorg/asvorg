@@ -5,6 +5,7 @@
 
 ## Projects/Tools
 
+- [Adaptive Deception Canaries](https://github.com/asvorg/adaptive-deception-canaries/) Canaries designed to trick and track offensive AI agents
 - [enum.sh](https://github.com/asvorg/enum.sh)
 - [RSA](https://github.com/asvorg/tiralabra)
 - [Password wallet](https://github.com/asvorg/ot-harjoitustyo)
